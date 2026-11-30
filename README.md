@@ -5,7 +5,7 @@ Desenvolvedor **Laravel/PHP** em Londrina (PR). Construo APIs, SaaS e sistemas q
 **Aberto a vaga CLT ou PJ e a projetos**, presencial ou híbrido em Londrina e região, e remoto no Brasil e no exterior.
 
 ## Produtos próprios no ar
-- **[Contalar](https://contalar.ia.br)**: SaaS de finanças do lar com Laravel, Vue (Inertia), PostgreSQL, pagamentos com Asaas, login com Google e IA.
+- **[Contalar](https://contalar.ia.br)**: SaaS de finanças do lar com Laravel, Vue (Inertia), PostgreSQL, pagamentos com Asaas, login com Google e IA. [Estudo de caso público](https://github.com/paulor2811/contalar-case-study).
 - **Pauta**: robô de conteúdo que transforma palavras-chave em artigos para SEO e publica pela API do site (uso interno).
 - **[pauloricardo.dev.br](https://pauloricardo.dev.br)**: meu portfólio, com blog e painel que mede a origem de cada contato.
 
